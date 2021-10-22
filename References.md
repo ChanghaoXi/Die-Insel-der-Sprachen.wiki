@@ -1,5 +1,3 @@
-**This page contains all the items in the reference list**
-
 ## Reference List
 - Adesope, O., Trevisan, D., & Sundararajan, N. (2017). Rethinking the Use of Tests: A Meta-Analysis of Practice Testing. Review Of Educational Research, 87(3), 659-701. https://doi.org/10.3102/0034654316689306
 - Davis, D., Kizilcec, R., Hauff, C., & Houben, G. (2018). The half-life of MOOC knowledge. Proceedings Of The 8Th International Conference On Learning Analytics And Knowledge. https://doi.org/10.1145/3170358.3170383
