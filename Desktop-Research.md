@@ -1,4 +1,4 @@
-**This page listed findings and insights gather from desktop and primary research conducted, quotes from interviews will also be included to support the findings & insights when it is approciate.**
+**This page listed findings and insights gather from desktop research conducted, quotes from interviews will also be included to support the findings & insights when it is approciate.**
 
 
 ## The relationship between the concepts 'Social Presence'&'Connectedness'
