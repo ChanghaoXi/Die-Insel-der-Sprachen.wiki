@@ -59,7 +59,7 @@ This page displays all of the systems requirements for 'Die Insel der Sprachen',
 
 - The user should be able to improve their skills that are related to all four main areas (listening, reading, speaking and writing) of language learning via completing quests.
 
-- **Rationales:** Having a wide coverage of quests for all areas that are related to language learning is the specific way that complete and comprehensive learning experiences can be guaranteed with one single application. Due to the nature of different language related skills, corresponding quests are presented in different formats (Check the wiki page [Type of Quests](Type of Quests) for more information), which makes the process of quest completion more engaging and less boring and hence increase the probability to keep users motivated and stick to the system in the long term.
+- **Rationales:** Having a wide coverage of quests for all areas that are related to language learning is the specific way that complete and comprehensive learning experiences can be guaranteed with one single application. Due to the nature of different language related skills, corresponding quests are presented in different formats (Check the wiki page [Type of Quests](Type-of-Quests) for more information), which makes the process of quest completion more engaging and less boring and hence increase the probability to keep users motivated and stick to the system in the long term.
 
 - **R3:** *“If I can improve my skills of listening, speaking, reading and writing by using one piece of software ... instead of using multiple of them at the same time, which is a bit annoying to be honest.”*
 
