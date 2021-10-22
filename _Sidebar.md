@@ -3,3 +3,5 @@
 [Home](./)
 
 [Design Process Overview](Design-Process-Overview)
+
+[Poster](Poster)
