@@ -1,0 +1,1 @@
+This is the wiki page for type of quests
