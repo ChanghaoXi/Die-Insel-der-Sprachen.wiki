@@ -23,3 +23,5 @@
 [Conceptual Design](Conceptual-Design)
 
 [System Requirements](System-Requirements)
+
+[Type of Quests](Type-of-Quests)
