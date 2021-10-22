@@ -1,1 +1,1 @@
-This is the page for deisgn process overview
+This is the page for the design process overview
