@@ -9,3 +9,7 @@
 [Poster](Poster)
 
 [Additional Promotional Material](Additional-Promotional-Material)
+
+## Research
+
+[Desktop Research](Desktop-Research)
