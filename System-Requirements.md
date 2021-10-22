@@ -79,7 +79,7 @@ This page displays all of the systems requirements for 'Die Insel der Sprachen',
 
 <br>
 
-**Requirement 8: Accessibility of guidance(Updated from Evaluation)**
+**Requirement 8: Accessibility of guidance (Updated from Evaluation)**
 
 - The user should be able to receive guidance in certain forms when they are interacting with the system
 
@@ -91,7 +91,7 @@ This page displays all of the systems requirements for 'Die Insel der Sprachen',
 
 <br>
 
-**Requirement 9: Immersive learning experience**
+**Requirement 9: Immersive learning experience** (Updated from Evaluation)
 
 - The user should be able to feel the connection between quests and knowledge covered in practice in order to receive immersive learning experience
 
