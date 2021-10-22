@@ -2,6 +2,8 @@
 
 [Home](./)
 
+## Deliverables 
+
 [Design Process Overview](Design-Process-Overview)
 
 [Poster](Poster)
