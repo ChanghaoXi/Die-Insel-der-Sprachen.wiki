@@ -59,7 +59,7 @@ Various applications that are specifically designed for language learning on the
 - **R1:** *“It is not hard to meet new people to start a conversation on Tandem, but those conversations are very likely to be small talks instead of long lasting meaningful conversations … I cannot learn too much out of them and honestly speaking, I felt tired to continue using Tandem.”*
 
 
-
+**Please note that all the references are listed on the separate [References](References) wiki page**
 
 
 
