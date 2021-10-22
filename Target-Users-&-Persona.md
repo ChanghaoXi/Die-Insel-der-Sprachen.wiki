@@ -15,3 +15,17 @@ The target audience of the proposed solution are individuals aged 18-28 years ol
 
 **R5:** *“For instance, when I’m preparing for an IELTS reading test, I need to expand my lexical resources quickly.”*
 
+
+## Persona
+![Persona](https://user-images.githubusercontent.com/88121807/138457781-c9bc00e0-5977-4391-bfbf-d62421944557.png)
+
+
+## Scenario
+
+Alex Zhang, a software engineer who is currently trying to improve his Chinese to communicate with his Chinese client. He saw an advertisement of ‘Die Insel der Sprachen’ from the internet and was intrigued by its label ‘One-stop language learning app that you will ever need’. He decided to give it a go since he has been so tired of switching between different language learning applications and remembering all the different accounts for each of them.
+
+Today is a rainy day. Alex has already finished all his work, but because it is raining outside and he forgot to bring his umbrella, he decided to stay at the office for a bit longer. Without anything else to do, he opened ‘Die Insel der Sprachen’ to check if there is any new quest that he can complete to make use of the free time that he had. Considering that a couple of his colleagues are still working, and he doesn’t want to keep his earphones on after wearing them for the whole day. He visited the Settings page and activated the option of ‘Unable to talk’ and ‘Zero-Volume’. When he returned to the map page, he found that all quests related to speaking practice and listening practice had been filtered. He then reviewed the remaining quests and picked 3 of them to complete before the rain was stopped.
+
+Alex planned to study for a bit more tomorrow as he was really close to the point where he can unlock the achievement of ‘Completed 50 quests’, he cannot wait to get the special shining badge for that. 
+
+**Please note that all the references are listed on the separate [References](References) wiki page**
