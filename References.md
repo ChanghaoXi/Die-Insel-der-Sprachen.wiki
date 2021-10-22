@@ -7,3 +7,6 @@
 - Rettie, R. (2003). Connectedness, awareness and social presence. 6th Annual International Workshop on Presence. https://core.ac.uk/display/90173?utm_source=pdf&utm_medium=banner&utm_campaign=pdf-decoration-v1.
 - Sugiyama, B., Anacleto, J., Fels, S., & Caseli, H. (2010). Using cultural knowledge to assist communication between people with different cultural background. Proceedings Of The 28Th ACM International Conference On Design Of Communication - SIGDOC '10. https://doi.org/10.1145/1878450.1878481
 
+**Persona Creation**
+- User Persona Template and Examples | Xtensio. Xtensio. (2021). Retrieved 20 October 2021, from https://xtensio.com/user-persona-template/.
+
