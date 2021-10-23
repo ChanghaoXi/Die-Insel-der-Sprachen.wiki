@@ -32,4 +32,29 @@ The following questions will be asked in the interview session:
 
 2. Based on your past experiences of language learning, what is the most important factor that is required to be considered for best learning outcomes when it comes to design and develop a language learning application? Please also justify your answer briefly.
 
-## Evaluation Results
+## Evaluation results
+
+**R3**
+
+20 years old male, full-time international student at UQ, born and raised in China, has studied English for 11 years since primary school.
+
+- **Observation:** The participant stuck at the first task for roughly 2 minutes after received the notification of completing the entry trial. Because lack of response from the system’s side, he couldn’t find the correct place to click in order to generate questions for the entry trial after several attempts. Because the entry trial was designed as a compulsory step to decide initial level based on user’s language proficiency level, he cannot skip or close the entry trial & buttons to navigate to other pages are all deactivated at the same time. Eventually he gave up and the rest of pages were demonstrated to him after this.
+
+**Answers to interview questions**
+
+Generally, he had a positive attitude towards gamified language learning process, as it will be effective to provide immersive learning experience and provides sustainable motivation.
+
+- *“I think the idea of learning in the gamified way is okay … interactive game may be an effective way to provide immersive learning experience and keep users motivated.”*
+ 
+He also mentioned that it is important to maintain a balance between actual learning outcomes and the level of gamification for motivation. Focusing too much on the game part and make it overly complicated may cause negative impacts towards motivation of learning.
+
+- *“I think it is important to maintain a balance between the achievement of actual learning goals and maintenance of their motivation and interests … I was literally stuck at the entry trial for the whole time, stuck at certain place and cannot find a way out heavily influenced my initial motivation to keep using the app at the starting point.”*
+
+He finished his answer with repeated the feelings of confusion and lose when stuck with the entry trial with no assistance. 
+- *“I have no idea how to deal with the entry trial that jumped onto my face straight away right after I logged in. Aside from the message that I will need to take an entry trial to decide my initial level of language proficiency, I got nothing to remind me about what is happening.”*
+
+He noticed that nearly all of the language learning apps that he used only focus on a single or a couple of aspects of language related skills. In that case, he had to switch to different apps constantly for a complete learning experience.
+
+- *“From my point of view, the most important factor to consider is a diverse range of functionalities that are integrated into one single application, so I can improve my skills of listening, speaking, reading and writing by using one piece of software, instead of using multiple of them at the same time, which is a bit annoying to be honest.”*
+
+## Insights
