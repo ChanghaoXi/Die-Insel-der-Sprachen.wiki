@@ -85,7 +85,7 @@ This page displays all of the systems requirements for 'Die Insel der Sprachen',
 
 - **Rationale:** Guidance is necessary to improve the effectiveness and efficiency of communication between the system and the user, it will also make the process of interaction flows smoother via avoiding the situation where the user is stuck at a certain page or location. Guidance is necessary especially when users have no previous background of how the system works when they are new to the application.
 
-- **R5:** *“I have no idea how to deal with the entry trial that jumped onto my face straight away right after I logged in. Aside from the message that I will need to take an entry trial to decide my initial level of language proficiency, I got nothing to remind me about what is happening.”*
+- **R3:** *“I have no idea how to deal with the entry trial that jumped onto my face straight away right after I logged in. Aside from the message that I will need to take an entry trial to decide my initial level of language proficiency, I got nothing to remind me about what is happening.”*
 
 - **R6:** *“I figure it will be nice if a start-up tutorial kind of thing could be integrated into the system, because I think it is not likely for a new user to figure out how this system works swiftly without offering some guidance.”*
 
