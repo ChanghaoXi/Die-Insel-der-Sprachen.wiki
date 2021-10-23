@@ -30,7 +30,7 @@
 
 ## Evaluation Round 1
 
-[Low Fidelity Prototype](Low-Fidelity-Prototype)
+[Low Fidelity Prototype & Evaluation](Low-Fidelity-Prototype-&-Evaluation)
 
 ## Evaluation Round 2
 
