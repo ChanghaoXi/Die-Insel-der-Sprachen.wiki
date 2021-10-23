@@ -58,3 +58,21 @@ He noticed that nearly all of the language learning apps that he used only focus
 - *“From my point of view, the most important factor to consider is a diverse range of functionalities that are integrated into one single application, so I can improve my skills of listening, speaking, reading and writing by using one piece of software, instead of using multiple of them at the same time, which is a bit annoying to be honest.”*
 
 ## Insights
+After conducted analysis to the results and feedback gather from evaluation of the low fidelity prototype, the core functionalities & system requirements of ‘Die Insel der Sprachen’ were revised and refined.
+
+<br>
+
+**The entry trial**
+
+The feature of entry trial was recognised as unnecessary to system and hence removed from the system. An alternate way to set up users’ language proficiency level is required.
+
+- It is overly complicated for new users, who have no previous background to the system. 
+- Entry trial heavily reduced the level of user control and freedom since it was set as an initial step, which cannot be skipped or bypassed, which may cause severe impacts to users’ motivation of using the app.
+
+**Insights and update to system requirements**
+
+- Accessibility of guidance in certain forms should be guaranteed when user is interacting with the system, especially for individuals who are not familiar with the system. Lack of guidance is one of the major reasons why the participant stuck at the entry trial and failed to complete rest of the tasks. (Check Requirement 8 in [System Requirements](System-Requirements) page for more information)
+
+- Expand core functionalities of the application for a wide coverage of trainings for language related skills could be an effective way to maintain the level of motivation, because the need of gaining complete learning experience in one single solution exists based on feedback from participant. This is consistent with feedback from Week 8 Stand Up (Check Requirement 1 in [System Requirements](System-Requirements) page for more information)
+
+- The way of integrating training for different language related skills into the system and combine them with the game in an appreciate way needs to be considered carefully since this is the key for immersive learning experience. One idea is to expand the diversity of quests to make them suitable for distinct aspects of language learning (listening, speaking, reading and writing). (Check Requirement 6 in [System Requirements](System-Requirements) page for more information).
