@@ -34,7 +34,7 @@
 
 ## Evaluation Round 2
 
-[Medium Fidelity Prototype](Medium-Fidelity-Prototype)
+[Medium Fidelity Prototype & Evaluation](Medium-Fidelity-Prototype-&-Evaluation)
 
 ## Stand-Up Feedback
 
